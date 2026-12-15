@@ -913,7 +913,7 @@ const PREVIEW=/preview/i.test(location.search+location.hash);
 const GCQ=[];
 function track(name){ if(!GC_CODE||PREVIEW)return; const ev={path:'xmas/'+name,title:name,event:true};
   if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count(ev); else GCQ.push(ev) }
-if(GC_CODE&&!PREVIEW){ window.goatcounter={no_onload:true};
+if(GC_CODE&&!PREVIEW){ window.goatcounter={};
   const sc=document.createElement('script'); sc.async=true; sc.src='https://gc.zgo.at/count.js';
   sc.setAttribute('data-goatcounter','https://'+GC_CODE+'.goatcounter.com/count');
   sc.onload=()=>{ while(GCQ.length&&window.goatcounter.count)window.goatcounter.count(GCQ.shift()) };
@@ -1149,7 +1149,7 @@ grid.addEventListener('click',e=>{
 const nm=document.getElementById('xmName'); nm.value=st.name||'';
 nm.addEventListener('input',()=>{const v=cleanIni(nm.value); if(nm.value!==v)nm.value=v; st.name=v; save(); const si=document.getElementById('xmSendIni'); if(si)si.value=v});
 
-if(!st.act[TODAY]){st.act[TODAY]=1;save();track('active-'+TODAY)}
+if(GC_CODE&&!PREVIEW){st.gc=st.gc||{}; if(!st.gc['a'+TODAY]){st.gc['a'+TODAY]=1;save();track('active-'+TODAY)}}
 banner(); drawGrid();
 })();
 </script>
