@@ -1403,29 +1403,45 @@ banner(); drawGrid();
 
 <div class="card" style="margin-top:14px">
 <h3>Your case studies</h3>
-<p>Learn one place-specific fact for every row. These are the examples examiners will be looking for.</p>
-<div class="tw"><table class="tariff">
-<tr><th>Topic</th><th>What OCR asks for</th><th>Your case study</th></tr>
-<tr><td>Global Hazards</td><td>Non-UK weather hazard</td><td><b>The Big Dry</b>, Australia, 1997 to 2009</td></tr>
-<tr><td>Global Hazards</td><td>UK weather hazard</td><td><b>Storm Desmond</b>, Cumbria, December 2015</td></tr>
-<tr><td>Global Hazards</td><td>Tectonic event</td><td><b>Kashmir earthquake</b>, 2005</td></tr>
-<tr><td>Changing Climate</td><td>Impacts around the world and in the UK</td><td><b>Tuvalu and Kiribati</b>; the UK heatwave of 2022</td></tr>
-<tr><td>Distinctive Landscapes</td><td>UK river basin</td><td><b>The River Eden</b>, Cumbria</td></tr>
-<tr><td>Distinctive Landscapes</td><td>UK coastal landscape</td><td><b>The Dorset coast</b> (Isle of Purbeck and Swanage)</td></tr>
-<tr><td>Sustaining Ecosystems</td><td>Sustainable management of a rainforest</td><td><b>Yachana Lodge</b>, Ecuador</td></tr>
-<tr><td>Sustaining Ecosystems</td><td>Small-scale polar management</td><td><b>Baffin Island</b>: Ninginganiq, the bowhead whale sanctuary</td></tr>
-<tr><td>Sustaining Ecosystems</td><td>Global polar management</td><td><b>The Arctic Council</b></td></tr>
-<tr><td>Urban Futures</td><td>AC city</td><td><b>London</b></td></tr>
-<tr><td>Urban Futures</td><td>LIDC city</td><td><b>Lagos</b>, Nigeria</td></tr>
-<tr><td>Dynamic Development</td><td>LIDC</td><td><b>The DRC</b></td></tr>
-<tr><td>Dynamic Development</td><td>Top-down and bottom-up schemes</td><td><b>The Inga dams</b> and the <b>SOPACDI</b> coffee cooperative</td></tr>
-<tr><td>UK in the 21st Century</td><td>Changing population and ethnic diversity</td><td><b>London</b></td></tr>
-<tr><td>UK in the 21st Century</td><td>Economic hub</td><td><b>Canary Wharf</b></td></tr>
-<tr><td>UK in the 21st Century</td><td>UK role in a global conflict</td><td><b>Russia and Ukraine</b></td></tr>
-<tr><td>UK in the 21st Century</td><td>UK media export</td><td><b>Harry Potter</b></td></tr>
-<tr><td>Fieldwork</td><td>Physical (Paper 1)</td><td><b>Longshore drift at Tankerton beach</b></td></tr>
-<tr><td>Fieldwork</td><td>Human (Paper 2)</td><td><b>Traffic in Whitstable town centre</b></td></tr>
-</table></div>
+<p>Learn one place-specific fact for every case study. These are the examples examiners will be looking for.</p>
+<p class="lead" style="margin:4px 0 0">Tap a tile for its one-page case study sheet.</p>
+<div class="cshead">Global Hazards</div><div class="cstiles">
+<button class="cstile" data-cs="bigdry"><img data-alt="Cracked mud and dead trees at a drawn-down reservoir during the Big Dry" alt=""><span class="cst">The Big Dry</span><span class="csw">Non-UK weather hazard</span></button>
+<button class="cstile" data-cs="desmond"><img data-alt="The collapsed stone bridge at Pooley Bridge with floodwater rushing past" alt=""><span class="cst">Storm Desmond</span><span class="csw">UK weather hazard</span></button>
+<button class="cstile" data-cs="kashmir"><img data-alt="Collapsed concrete buildings and rubble across a town in Kashmir after the 2005 earthquake" alt=""><span class="cst">The Kashmir earthquake</span><span class="csw">Tectonic event</span></button>
+</div>
+<div class="cshead">Changing Climate</div><div class="cstiles">
+<button class="cstile" data-cs="islands"><img data-alt="Seawater flooding a road and buildings during a king tide in Funafuti, Tuvalu" alt=""><span class="cst">Tuvalu and Kiribati</span><span class="csw">Impacts around the world</span></button>
+<button class="cstile" data-cs="ukheat"><img data-alt="UK weather map forecasting temperatures of up to 40°C in July 2022" alt=""><span class="cst">Climate change in the UK</span><span class="csw">Impacts in the UK</span></button>
+</div>
+<div class="cshead">Distinctive Landscapes</div><div class="cstiles">
+<button class="cstile" data-cs="eden"><img data-alt="Aerial photo of large meanders on the River Eden near Salkeld" alt=""><span class="cst">The River Eden basin</span><span class="csw">UK river basin</span></button>
+<button class="cstile" data-cs="dorset"><img data-alt="Two white chalk stacks, Old Harry Rocks, rising out of the sea" alt=""><span class="cst">The Dorset coast</span><span class="csw">UK coastal landscape</span></button>
+</div>
+<div class="cshead">Sustaining Ecosystems</div><div class="cstiles">
+<button class="cstile" data-cs="yachana"><img data-alt="Small lodge buildings with thatched and red roofs surrounded by rainforest" alt=""><span class="cst">Yachana Lodge</span><span class="csw">Managing a rainforest</span></button>
+<button class="cstile" data-cs="baffin"><img data-alt="The Inuit settlement of Pond Inlet beside sea ice and mountains on Baffin Island" alt=""><span class="cst">Ninginganiq, Baffin Island</span><span class="csw">Small-scale polar management</span></button>
+<button class="cstile" data-cs="council"><img data-alt="Map of the Arctic showing the eight member states of the Arctic Council" alt=""><span class="cst">The Arctic Council</span><span class="csw">Global polar management</span></button>
+</div>
+<div class="cshead">Urban Futures</div><div class="cstiles">
+<button class="cstile" data-cs="london"><img data-alt="The City of London skyline with the Gherkin and the Thames" alt=""><span class="cst">London</span><span class="csw">AC city</span></button>
+<button class="cstile" data-cs="lagos"><img data-alt="Aerial view of Makoko, wooden houses on stilts above the water of Lagos Lagoon" alt=""><span class="cst">Lagos</span><span class="csw">LIDC city</span></button>
+</div>
+<div class="cshead">Dynamic Development</div><div class="cstiles">
+<button class="cstile" data-cs="drc"><img data-alt="Busy street market in Kinshasa with traders and a taxi" alt=""><span class="cst">The Democratic Republic of the Congo</span><span class="csw">LIDC</span></button>
+<button class="cstile" data-cs="inga"><img data-alt="The Inga hydroelectric dams and power station on the Congo River" alt=""><span class="cst">The Inga dams</span><span class="csw">Top-down scheme</span></button>
+<button class="cstile" data-cs="sopacdi"><img data-alt="A coffee farmer spreading coffee beans to dry on raised beds in South Kivu" alt=""><span class="cst">SOPACDI coffee cooperative</span><span class="csw">Bottom-up scheme</span></button>
+</div>
+<div class="cshead">UK in the 21st Century</div><div class="cstiles">
+<button class="cstile" data-cs="ldnpop"><img data-alt="Map of London boroughs shaded by non-white population" alt=""><span class="cst">London&#x27;s changing population</span><span class="csw">Population and ethnic diversity</span></button>
+<button class="cstile" data-cs="canary"><img data-alt="Panorama of the Canary Wharf skyscrapers across the River Thames" alt=""><span class="cst">Canary Wharf</span><span class="csw">Economic hub</span></button>
+<button class="cstile" data-cs="ukraine"><img data-alt="The Union flag and the Ukrainian flag flying above 10 Downing Street" alt=""><span class="cst">Russia and Ukraine</span><span class="csw">UK role in a global conflict</span></button>
+<button class="cstile" data-cs="potter"><img data-alt="Giant chess-piece statues outside the entrance to Warner Bros Studio Tour London at Leavesden" alt=""><span class="cst">Harry Potter</span><span class="csw">UK media export</span></button>
+</div>
+<div class="cshead">Fieldwork</div><div class="cstiles">
+<button class="cstile" data-cs="tankerton"><img data-alt="Timber groyne at Tankerton beach" alt=""><span class="cst">Longshore drift at Tankerton</span><span class="csw">Physical (Paper 1)</span></button>
+<button class="cstile" data-cs="traffic"><img data-alt="Oxford Street, Whitstable" alt=""><span class="cst">Traffic in Whitstable</span><span class="csw">Human (Paper 2)</span></button>
+</div>
 </div>
 
 <div class="grid c2" style="margin-top:14px">
